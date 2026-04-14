@@ -12,6 +12,9 @@ viewsettings.json
 # Carpetas de metadatos (opcional, ver nota abajo)
 # META-INF/
 # Thumbnails/
+# Miniaturas e imágenes de previsualización
+**/Thumbnails/
+**/thumbnail.png
 
 # Logs o archivos de sesión
 *.log
