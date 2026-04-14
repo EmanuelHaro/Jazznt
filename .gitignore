@@ -1,0 +1,17 @@
+# Configuraciones personales/locales (NO trackear)
+audiosettings.json
+viewsettings.json
+
+# Archivos temporales y de respaldo de MuseScore
+# MuseScore crea archivos ocultos que empiezan con . y terminan con # o ~
+.*.mscx#
+.*.mscz#
+*.mscx~
+*.mscz~
+
+# Carpetas de metadatos (opcional, ver nota abajo)
+# META-INF/
+# Thumbnails/
+
+# Logs o archivos de sesión
+*.log
